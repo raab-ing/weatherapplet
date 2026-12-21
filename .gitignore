@@ -1,0 +1,19 @@
+# build artifacts
+build/
+dist/
+__pycache__/
+*.pyc
+
+# runtime state (machine/user-specific)
+weather-settings.json
+weather-cache.json
+last-frame.png
+
+# dev-render outputs
+tools/page*.png
+tools/icons.png
+tools/icon_prev.png
+
+# windows cruft
+nul
+Thumbs.db
